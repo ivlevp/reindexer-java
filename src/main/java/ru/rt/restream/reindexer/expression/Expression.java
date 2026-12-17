@@ -122,7 +122,7 @@ public interface Expression {
     /**
      * Creates a {@link FlatArrayLengthFunction} to use for array comparison.
      * The function can be compared with an arithmetic expression on either side.
-     * A field name that is not a plain identifier is quoted when that comparison is serialized.
+     * A field name that is not a plain identifier is double-quoted in the query SQL text.
      *
      * @param fieldName the field name to use
      * @return the {@link FlatArrayLengthFunction} to use

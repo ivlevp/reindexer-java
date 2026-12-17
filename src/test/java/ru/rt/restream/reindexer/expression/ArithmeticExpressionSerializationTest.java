@@ -57,28 +57,28 @@ public class ArithmeticExpressionSerializationTest {
 
     @Test
     public void testFieldNameQuoting() {
-        assertEquals("flat_array_len(id)", Expression.flatArrayLength("id").arithmeticText());
-        assertEquals("flat_array_len(nested.field)", Expression.flatArrayLength("nested.field").arithmeticText());
-        assertEquals("flat_array_len(arr[*])", Expression.flatArrayLength("arr[*]").arithmeticText());
-        assertEquals("flat_array_len(arr[0])", Expression.flatArrayLength("arr[0]").arithmeticText());
-        assertEquals("flat_array_len(#pk)", Expression.flatArrayLength("#pk").arithmeticText());
-        assertEquals("flat_array_len(@x)", Expression.flatArrayLength("@x").arithmeticText());
-        assertEquals("flat_array_len(now)", Expression.flatArrayLength("now").arithmeticText());
-        assertEquals("flat_array_len(flat_array_len)", Expression.flatArrayLength("flat_array_len").arithmeticText());
-        assertEquals("flat_array_len(empty)", Expression.flatArrayLength("empty").arithmeticText());
-        assertEquals("flat_array_len(\"true\")", Expression.flatArrayLength("true").arithmeticText());
-        assertEquals("flat_array_len(\"False\")", Expression.flatArrayLength("False").arithmeticText());
-        assertEquals("flat_array_len(\"NULL\")", Expression.flatArrayLength("NULL").arithmeticText());
-        assertEquals("flat_array_len(\"not\")", Expression.flatArrayLength("not").arithmeticText());
-        assertEquals("flat_array_len(\"Select\")", Expression.flatArrayLength("Select").arithmeticText());
-        assertEquals("flat_array_len(\"equal_position\")", Expression.flatArrayLength("equal_position").arithmeticText());
-        assertEquals("flat_array_len(\"123\")", Expression.flatArrayLength("123").arithmeticText());
-        assertEquals("flat_array_len(\"a+b\")", Expression.flatArrayLength("a+b").arithmeticText());
-        assertEquals("flat_array_len(\"a.*\")", Expression.flatArrayLength("a.*").arithmeticText());
-        assertEquals("flat_array_len(\"a\\\"b\")", Expression.flatArrayLength("a\"b").arithmeticText());
-        assertEquals("flat_array_len(\"цена\")", Expression.flatArrayLength("цена").arithmeticText());
-        assertEquals("now(sec)", Expression.now().arithmeticText());
-        assertEquals("now(msec)", Expression.now(TimeUnit.MILLIS).arithmeticText());
+        assertEquals("flat_array_len(id)", Expression.flatArrayLength("id").toString());
+        assertEquals("flat_array_len(nested.field)", Expression.flatArrayLength("nested.field").toString());
+        assertEquals("flat_array_len(arr[*])", Expression.flatArrayLength("arr[*]").toString());
+        assertEquals("flat_array_len(arr[0])", Expression.flatArrayLength("arr[0]").toString());
+        assertEquals("flat_array_len(#pk)", Expression.flatArrayLength("#pk").toString());
+        assertEquals("flat_array_len(@x)", Expression.flatArrayLength("@x").toString());
+        assertEquals("flat_array_len(now)", Expression.flatArrayLength("now").toString());
+        assertEquals("flat_array_len(flat_array_len)", Expression.flatArrayLength("flat_array_len").toString());
+        assertEquals("flat_array_len(empty)", Expression.flatArrayLength("empty").toString());
+        assertEquals("flat_array_len(\"true\")", Expression.flatArrayLength("true").toString());
+        assertEquals("flat_array_len(\"False\")", Expression.flatArrayLength("False").toString());
+        assertEquals("flat_array_len(\"NULL\")", Expression.flatArrayLength("NULL").toString());
+        assertEquals("flat_array_len(\"not\")", Expression.flatArrayLength("not").toString());
+        assertEquals("flat_array_len(\"Select\")", Expression.flatArrayLength("Select").toString());
+        assertEquals("flat_array_len(\"equal_position\")", Expression.flatArrayLength("equal_position").toString());
+        assertEquals("flat_array_len(\"123\")", Expression.flatArrayLength("123").toString());
+        assertEquals("flat_array_len(\"a+b\")", Expression.flatArrayLength("a+b").toString());
+        assertEquals("flat_array_len(\"a.*\")", Expression.flatArrayLength("a.*").toString());
+        assertEquals("flat_array_len(\"a\\\"b\")", Expression.flatArrayLength("a\"b").toString());
+        assertEquals("flat_array_len(\"цена\")", Expression.flatArrayLength("цена").toString());
+        assertEquals("now(sec)", Expression.now().toString());
+        assertEquals("now(msec)", Expression.now(TimeUnit.MILLIS).toString());
     }
 
     @Test

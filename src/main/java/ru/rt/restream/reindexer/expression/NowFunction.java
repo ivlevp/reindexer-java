@@ -51,18 +51,9 @@ public final class NowFunction extends FunctionExpression implements PreceptFunc
         return FUNCTION_TYPE;
     }
 
-    /**
-     * Returns {@code now(unit)} text for an arithmetic {@code WHERE} operand.
-     *
-     * @return the arithmetic expression text
-     */
-    public String arithmeticText() {
-        return "now(" + unit.getName() + ')';
-    }
-
     @Override
     public String toString() {
-        return arithmeticText();
+        return "now(" + unit.getName() + ')';
     }
 
 }

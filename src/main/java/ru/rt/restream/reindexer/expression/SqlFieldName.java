@@ -16,7 +16,7 @@
 package ru.rt.restream.reindexer.expression;
 
 /**
- * Quotes a field name the same way the server prints it inside an arithmetic expression.
+ * Quotes a field name the same way the server prints it in SQL.
  */
 final class SqlFieldName {
 
